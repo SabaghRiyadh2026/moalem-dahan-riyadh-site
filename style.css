@@ -6,11 +6,14 @@
 
 .service-card-image{display:block;width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:18px}.service-card{overflow:hidden}
 
-/* أزرار التواصل العائمة */
-.floating-contact{position:fixed;bottom:18px;inset-inline:16px;z-index:1000;display:flex;justify-content:center;gap:10px;pointer-events:none}
-.floating-contact a{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;min-width:145px;padding:11px 20px;border-radius:999px;font-weight:800;box-shadow:0 5px 20px #0003;border:2px solid #fff}
-.floating-contact .float-call{background:var(--gold);color:#18263a}
-.floating-contact .float-wa{background:#218b61;color:#fff}
-@media(min-width:761px){.floating-contact{inset-inline:auto;right:24px;bottom:24px;flex-direction:column}.floating-contact a{min-width:155px}}
-@media(max-width:420px){.floating-contact{inset-inline:8px;bottom:10px;gap:7px}.floating-contact a{min-width:0;flex:1;padding:10px 8px;font-size:14px}}
-body{padding-bottom:68px}
+/* أزرار الهاتف وواتساب العائمة في جميع صفحات الموقع */
+.floating-contact{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:1000;display:flex;align-items:center;justify-content:center;gap:12px;pointer-events:none}
+.floating-contact a{pointer-events:auto;width:58px;height:58px;min-width:58px;padding:0;border:2px solid #fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 5px 18px #0003;transition:transform .18s ease,box-shadow .18s ease}
+.floating-contact a:hover{transform:translateY(-3px);box-shadow:0 8px 22px #0004}
+.floating-contact a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.floating-contact svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.floating-contact .float-call{background:#1674d1}
+.floating-contact .float-wa{background:#20b968}
+.floating-contact .float-wa svg{fill:#fff;stroke:none;width:29px;height:29px}
+body{padding-bottom:88px}
+@media(max-width:420px){.floating-contact{bottom:12px;gap:10px}.floating-contact a{width:54px;height:54px;min-width:54px}.floating-contact svg{width:24px;height:24px}}
