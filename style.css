@@ -29,3 +29,11 @@
 .back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:24px;padding-top:48px;padding-bottom:58px}.hero-visual{min-height:265px;max-width:390px;grid-row:1}.hero-content{grid-row:2}.hero-photo-main{height:82%;width:70%}.hero-photo-small{height:42%;width:40%}.floating-actions{left:10px;bottom:12px;gap:7px}.floating-actions a{min-width:0;padding:8px 12px;font-size:12px}.float-icon{width:23px;height:23px}.back-to-top{right:10px;bottom:14px;width:42px;height:42px}}
 @media(prefers-reduced-motion:reduce){.hero-photo{animation:none}}
+
+/* Fixed quick-contact controls shared by every page */
+.floating-actions{position:fixed;left:18px;bottom:20px;z-index:1000;display:flex;flex-direction:column;gap:10px}
+.floating-actions a{display:flex;align-items:center;gap:10px;min-width:145px;padding:12px 17px;border-radius:40px;color:#fff;font-weight:900;box-shadow:0 7px 22px #07142645;border:2px solid #ffffffd9}
+.floating-actions .float-call{background:#14243a}
+.floating-actions .float-whatsapp{background:#168b5b}
+.floating-actions .float-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#ffffff24;font-size:17px}
+@media(max-width:680px){.floating-actions{left:10px;bottom:12px;gap:7px}.floating-actions a{min-width:0;padding:9px 13px;font-size:12px}.floating-actions .float-icon{width:23px;height:23px}}
