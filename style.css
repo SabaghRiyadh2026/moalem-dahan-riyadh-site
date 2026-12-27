@@ -37,3 +37,6 @@
 .floating-actions .float-whatsapp{background:#168b5b}
 .floating-actions .float-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#ffffff24;font-size:17px}
 @media(max-width:680px){.floating-actions{left:10px;bottom:12px;gap:7px}.floating-actions a{min-width:0;padding:9px 13px;font-size:12px}.floating-actions .float-icon{width:23px;height:23px}}
+
+/* صور مربعات الخدمات */
+.service-card{display:flex;flex-direction:column;overflow:hidden;padding:0 0 24px;border-radius:20px}.service-image{width:100%;height:230px;object-fit:cover;display:block;margin:0 0 18px}.service-card .card-no,.service-card h3,.service-card p,.service-card .more{margin-inline:22px}.service-card .more{margin-top:auto}@media(max-width:600px){.service-image{height:240px}}
