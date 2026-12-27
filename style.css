@@ -5,3 +5,12 @@
 .work-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 34px}.work-gallery figure{margin:0;overflow:hidden;border:1px solid #e6e9ed;border-radius:14px;background:#fff;box-shadow:0 8px 24px #14243a0d}.work-gallery img{display:block;width:100%;height:250px;object-fit:cover}.work-gallery figcaption{padding:10px 13px;color:#536174;font-size:14px;line-height:1.7}.gallery-title{color:var(--navy);font-size:25px;margin:32px 0 14px}@media(max-width:600px){.work-gallery{grid-template-columns:1fr;gap:13px}.work-gallery img{height:230px}}
 
 .service-card-image{display:block;width:100%;height:190px;object-fit:cover;border-radius:10px;margin-bottom:18px}.service-card{overflow:hidden}
+
+/* أزرار التواصل العائمة */
+.floating-contact{position:fixed;bottom:18px;inset-inline:16px;z-index:1000;display:flex;justify-content:center;gap:10px;pointer-events:none}
+.floating-contact a{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;min-width:145px;padding:11px 20px;border-radius:999px;font-weight:800;box-shadow:0 5px 20px #0003;border:2px solid #fff}
+.floating-contact .float-call{background:var(--gold);color:#18263a}
+.floating-contact .float-wa{background:#218b61;color:#fff}
+@media(min-width:761px){.floating-contact{inset-inline:auto;right:24px;bottom:24px;flex-direction:column}.floating-contact a{min-width:155px}}
+@media(max-width:420px){.floating-contact{inset-inline:8px;bottom:10px;gap:7px}.floating-contact a{min-width:0;flex:1;padding:10px 8px;font-size:14px}}
+body{padding-bottom:68px}
