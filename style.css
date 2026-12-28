@@ -354,3 +354,26 @@ body:not(.jotun-page) .whatsapp{background:#218b61;color:#fff}
 .premium-copy h2{width:fit-content;max-width:100%;margin:16px auto!important;padding:10px 20px!important;background:linear-gradient(115deg,#101c30,#263b55);color:#f2d995!important;border:1px solid #c9a65c;border-radius:11px}
 .premium-copy p{max-width:760px;margin:12px auto;padding:14px 18px;background:linear-gradient(135deg,#fffefa,#f0e8d8);border:1px solid #e4d6b8;border-radius:11px;color:#344257!important;line-height:2.1}
 @media(max-width:600px){.premium-copy{width:92%;padding:14px;margin:26px auto}.premium-copy h2{font-size:21px;padding:8px 12px!important}.premium-copy p{padding:11px 12px}}
+
+/* توحيد ألوان جوتن لجميع الصفحات */
+body:not(.jotun-page){background:#f2eee5;color:#263247}
+body:not(.jotun-page) .site-header{background:#111e31;border-bottom:1px solid #b99550}
+body:not(.jotun-page) .brand{color:#fff}
+body:not(.jotun-page) .brand span{color:#e1c27b}
+body:not(.jotun-page) .call,body:not(.jotun-page) .primary{background:linear-gradient(135deg,#f0d99c,#bd9144);color:#182438}
+body:not(.jotun-page) .hero,body:not(.jotun-page) .page-hero{background:radial-gradient(ellipse at 15% 15%,#52627a 0%,transparent 42%),linear-gradient(135deg,#101c30 0%,#1d3049 52%,#3b3a36 100%);color:#fff}
+body:not(.jotun-page) .hero h1,body:not(.jotun-page) .page-hero h1{color:#f3d996}
+body:not(.jotun-page) .hero p,body:not(.jotun-page) .page-hero p{color:#edf0f4}
+body:not(.jotun-page) .eyebrow,body:not(.jotun-page) .crumb a{color:#e4c77f}
+body:not(.jotun-page) .crumb{color:#d8dce2}
+body:not(.jotun-page) .content h2,body:not(.jotun-page) .section-heading h2,body:not(.jotun-page) .gallery-title,body:not(.jotun-page) .section>h2,body:not(.jotun-page) .premium-copy h2{color:#f2d995;background:linear-gradient(145deg,#1b2b42,#263e59);border:1px solid #c5a45f;border-radius:13px;padding:10px 20px}
+body:not(.jotun-page) .content>p,body:not(.jotun-page) .premium-copy p{background:linear-gradient(145deg,#fffdf8,#f7f1e5);border:1px solid #dfcfaa;border-radius:13px;color:#4e5b6d}
+body:not(.jotun-page) .premium-copy{background:linear-gradient(145deg,#fffdf8,#f7f1e5);border:1px solid #dfcfaa;border-radius:20px}
+body:not(.jotun-page) .service-card{background:linear-gradient(155deg,#1b2b42,#263e59);border:1px solid #c5a45f;border-radius:17px}
+body:not(.jotun-page) .service-card h3,body:not(.jotun-page) .service-card .card-no{color:#f0d58f}
+body:not(.jotun-page) .service-card p{color:#e0e6ed}
+body:not(.jotun-page) .work-gallery figure{background:#fffdf8;border:1px solid #e0d1b1}
+body:not(.jotun-page) .work-gallery figcaption{color:#78613a;background:#f7f1e5}
+body:not(.jotun-page) .cta{background:radial-gradient(circle at top left,#4b5c72,#15243a 70%);border:1px solid #c7a45e}
+body:not(.jotun-page) .cta h2,body:not(.jotun-page) .back-link{color:#f0d58f}
+body:not(.jotun-page) footer{background:#0b1524;border-top:1px solid #b99550}
