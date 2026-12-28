@@ -386,3 +386,14 @@ body:not(.jotun-page) .jotun-contact p{max-width:700px;margin:10px auto 18px;col
 body:not(.jotun-page) .jotun-contact .actions{justify-content:center}
 body:not(.jotun-page) .jotun-contact .back-link{display:block;width:fit-content;margin:16px auto 0;color:#f0d58f!important;font-weight:700}
 @media(max-width:600px){body:not(.jotun-page) .jotun-contact{width:93%;margin:20px auto 40px;padding:26px 15px}body:not(.jotun-page) .jotun-contact h2{padding:11px 9px}}
+
+/* خطوات العمل بألوان فخمة فاتحة ودافئة */
+body:not(.jotun-page) .jotun-steps{width:min(94%,1000px);margin:28px auto;padding:32px 24px;text-align:center;border-radius:20px;background:linear-gradient(145deg,#fffdf8,#f4eee1);border:1px solid #d6bd82;box-shadow:0 12px 32px #26324716}
+body:not(.jotun-page) .jotun-steps .jotun-label{color:#967238;font-weight:800}
+body:not(.jotun-page) .jotun-steps h2{color:#29394d;font-size:clamp(23px,3vw,30px);margin:8px auto 20px}
+body:not(.jotun-page) .jotun-steps-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+body:not(.jotun-page) .jotun-steps-grid>div{padding:18px 12px;background:#fffdf9;border:1px solid #dfcfaa;border-radius:13px}
+body:not(.jotun-page) .jotun-steps-grid b{color:#a67d3b;font-size:24px}
+body:not(.jotun-page) .jotun-steps-grid h3{color:#34465a;margin:5px 0}
+body:not(.jotun-page) .jotun-steps-grid p{color:#596574;margin:0;font-size:14px}
+@media(max-width:700px){body:not(.jotun-page) .jotun-steps{width:93%;padding:24px 14px}body:not(.jotun-page) .jotun-steps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
