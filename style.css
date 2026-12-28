@@ -348,3 +348,9 @@ body:not(.jotun-page) .whatsapp{background:#218b61;color:#fff}
   body:not(.jotun-page) .content > p,
   body:not(.jotun-page) .content > ul{padding:10px 12px}
 }
+
+/* نصوص فاخرة موحدة لبقية الصفحات */
+.premium-copy{width:min(92%,900px);margin:38px auto;padding:24px;text-align:center;background:#f8f3e8;border:1px solid #d6bd82;border-radius:20px;box-shadow:0 12px 32px #101c3018}
+.premium-copy h2{width:fit-content;max-width:100%;margin:16px auto!important;padding:10px 20px!important;background:linear-gradient(115deg,#101c30,#263b55);color:#f2d995!important;border:1px solid #c9a65c;border-radius:11px}
+.premium-copy p{max-width:760px;margin:12px auto;padding:14px 18px;background:linear-gradient(135deg,#fffefa,#f0e8d8);border:1px solid #e4d6b8;border-radius:11px;color:#344257!important;line-height:2.1}
+@media(max-width:600px){.premium-copy{width:92%;padding:14px;margin:26px auto}.premium-copy h2{font-size:21px;padding:8px 12px!important}.premium-copy p{padding:11px 12px}}
