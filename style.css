@@ -377,3 +377,12 @@ body:not(.jotun-page) .work-gallery figcaption{color:#78613a;background:#f7f1e5}
 body:not(.jotun-page) .cta{background:radial-gradient(circle at top left,#4b5c72,#15243a 70%);border:1px solid #c7a45e}
 body:not(.jotun-page) .cta h2,body:not(.jotun-page) .back-link{color:#f0d58f}
 body:not(.jotun-page) footer{background:#0b1524;border-top:1px solid #b99550}
+
+/* قسم التواصل الموحد بنفس تصميم جوتن */
+body:not(.jotun-page) .jotun-contact{width:min(94%,1000px);padding:36px 20px;margin:22px auto 55px;border-radius:20px;text-align:center;background:radial-gradient(circle at top left,#4b5c72,#15243a 70%);color:#fff;border:1px solid #c7a45e}
+body:not(.jotun-page) .jotun-contact .jotun-kicker{display:inline-block;color:#d9b96f;font-weight:800}
+body:not(.jotun-page) .jotun-contact h2{display:block;width:100%;box-sizing:border-box;padding:13px 16px;border:1px solid #c6a45e;border-radius:12px;background:linear-gradient(110deg,#142238,#293d56 72%,#59482b);color:#f3d996!important;text-align:center;box-shadow:0 7px 18px #17263b20;font-size:clamp(24px,3vw,32px);margin:8px auto}
+body:not(.jotun-page) .jotun-contact p{max-width:700px;margin:10px auto 18px;color:#e3e9f0;background:#ffffff10;border:1px solid #d5b66b66;border-radius:10px;padding:12px 14px}
+body:not(.jotun-page) .jotun-contact .actions{justify-content:center}
+body:not(.jotun-page) .jotun-contact .back-link{display:block;width:fit-content;margin:16px auto 0;color:#f0d58f!important;font-weight:700}
+@media(max-width:600px){body:not(.jotun-page) .jotun-contact{width:93%;margin:20px auto 40px;padding:26px 15px}body:not(.jotun-page) .jotun-contact h2{padding:11px 9px}}
