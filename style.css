@@ -164,3 +164,67 @@ body.jotun-page footer{background:#0b1524;border-top:1px solid #b99550}
  body.jotun-page .jotun-hero:after{inset:8px}
 }
 @media(max-width:380px){body.jotun-page .jotun-gallery .work-gallery{grid-template-columns:1fr}body.jotun-page .jotun-gallery .work-gallery img{height:165px}}
+
+
+/* إبراز عناوين ونصوص صفحة جوتن بخلفيات فاخرة */
+body.jotun-page .jotun-main h2,
+body.jotun-page .jotun-steps h2,
+body.jotun-page .jotun-contact h2{
+  display:block;
+  width:100%;
+  box-sizing:border-box;
+  padding:13px 16px;
+  border:1px solid #c6a45e;
+  border-radius:12px;
+  background:linear-gradient(110deg,#142238,#293d56 72%,#59482b);
+  color:#f3d996 !important;
+  text-align:center;
+  box-shadow:0 7px 18px #17263b20;
+}
+body.jotun-page .jotun-main h3{
+  color:#b18a43;
+  background:linear-gradient(110deg,#f6edda,#fffaf0);
+  border-right:4px solid #bd984e;
+  border-radius:8px;
+  padding:9px 12px;
+}
+body.jotun-page .jotun-main .jotun-panel p{
+  background:linear-gradient(135deg,#fffefa,#f0e8d8);
+  border:1px solid #e4d6b8;
+  border-radius:11px;
+  padding:13px 16px;
+  color:#344257 !important;
+  box-shadow:0 4px 12px #24344a0b;
+  text-align:center;
+}
+body.jotun-page .jotun-feature p{
+  background:#ffffff12;
+  border:1px solid #d5b66b55;
+  border-radius:9px;
+  padding:11px;
+}
+body.jotun-page .jotun-steps-grid p{
+  background:#ffffff12;
+  border-radius:8px;
+  padding:9px 7px;
+}
+body.jotun-page .jotun-contact p{
+  background:#ffffff10;
+  border:1px solid #d5b66b66;
+  border-radius:10px;
+  padding:12px 14px;
+}
+body.jotun-page .jotun-hero h1{
+  display:inline-block;
+  padding:10px 20px;
+  border:1px solid #d6b66e88;
+  border-radius:13px;
+  background:linear-gradient(110deg,#ffffff12,#d7b86b20);
+  text-shadow:0 2px 12px #0008;
+}
+@media(max-width:600px){
+ body.jotun-page .jotun-main h2,
+ body.jotun-page .jotun-steps h2,
+ body.jotun-page .jotun-contact h2{padding:11px 9px}
+ body.jotun-page .jotun-main .jotun-panel p{padding:11px 12px}
+}
