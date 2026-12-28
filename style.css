@@ -111,3 +111,56 @@ body.interior-exterior-page .actions { justify-content:center !important; }
     max-height:112px !important;
   }
 }
+
+
+/* تصميم فاخر لصفحة دهانات جوتن فقط */
+body.jotun-page{background:#f2eee5;color:#263247}
+body.jotun-page .site-header{background:#111e31;border-bottom:1px solid #b99550}
+body.jotun-page .brand{color:#fff} body.jotun-page .brand span{color:#e1c27b}
+body.jotun-page .call{background:linear-gradient(135deg,#f0d99c,#bd9144);color:#182438}
+body.jotun-page .jotun-hero{position:relative;overflow:hidden;padding:62px 18px;background:radial-gradient(ellipse at 15% 15%,#52627a 0%,transparent 42%),linear-gradient(135deg,#101c30 0%,#1d3049 52%,#3b3a36 100%);color:#fff}
+body.jotun-page .jotun-hero:after{content:"";position:absolute;inset:12px;border:1px solid #d6b66e55;pointer-events:none}
+body.jotun-page .jotun-hero-inner{position:relative;z-index:1;max-width:820px;margin:auto}
+body.jotun-page .jotun-hero .crumb{color:#d8dce2}
+body.jotun-page .jotun-hero .crumb a{color:#e4c77f}
+body.jotun-page .jotun-kicker,body.jotun-page .jotun-label{display:inline-block;color:#d9b96f;font-weight:800}
+body.jotun-page .jotun-hero h1{color:#f3d996;font-size:clamp(32px,5vw,48px);margin:12px auto}
+body.jotun-page .jotun-hero p{max-width:720px;color:#edf0f4;margin:12px auto}
+body.jotun-page .jotun-hero .actions,body.jotun-page .jotun-contact .actions{justify-content:center}
+body.jotun-page .jotun-main{width:min(94%,1000px);margin:32px auto 55px}
+body.jotun-page .jotun-panel{background:linear-gradient(145deg,#fffdf8,#f7f1e5);border:1px solid #dfcfaa;border-radius:20px;box-shadow:0 16px 42px #19263a12;padding:28px;margin:22px auto;text-align:center}
+body.jotun-page .jotun-panel h2,body.jotun-page .jotun-steps h2{color:#9a742e;font-size:clamp(23px,3vw,30px);margin:8px auto 14px}
+body.jotun-page .jotun-panel p{max-width:820px;margin:10px auto;color:#4e5b6d;line-height:2.05}
+body.jotun-page .jotun-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px auto}
+body.jotun-page .jotun-feature{background:linear-gradient(155deg,#1b2b42,#263e59);border:1px solid #c5a45f;border-radius:17px;padding:22px 18px;text-align:center;box-shadow:0 12px 30px #15243b20}
+body.jotun-page .jotun-feature span{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#f1d99b,#b88d42);color:#17253a;font-weight:800}
+body.jotun-page .jotun-feature h3{color:#f0d58f;margin:10px 0;font-size:20px}
+body.jotun-page .jotun-feature p{color:#e0e6ed;margin:0;line-height:1.9}
+body.jotun-page .jotun-copy h2:not(:first-child){border-top:1px solid #e6d9bd;padding-top:18px;margin-top:22px}
+body.jotun-page .jotun-gallery .work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+body.jotun-page .jotun-gallery .work-gallery figure{max-width:350px;width:100%;margin:auto;border-color:#e0d1b1;box-shadow:0 8px 22px #1a2a4112}
+body.jotun-page .jotun-gallery .work-gallery img{height:180px;object-fit:cover}
+body.jotun-page .jotun-gallery figcaption{color:#78613a;font-weight:700}
+body.jotun-page .jotun-steps{padding:32px 24px;margin:22px auto;border-radius:20px;background:linear-gradient(135deg,#111e31,#263c55);text-align:center;box-shadow:0 15px 35px #16243b20}
+body.jotun-page .jotun-steps h2{color:#f0d58f}
+body.jotun-page .jotun-steps-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+body.jotun-page .jotun-steps-grid>div{padding:16px 10px;border:1px solid #c6a45e88;border-radius:13px;background:#ffffff0b}
+body.jotun-page .jotun-steps-grid b{color:#e8c879;font-size:24px}
+body.jotun-page .jotun-steps-grid h3{color:#fff;margin:5px 0}
+body.jotun-page .jotun-steps-grid p{color:#d7e0e9;margin:0;font-size:14px}
+body.jotun-page .jotun-contact{padding:36px 20px;margin:22px auto;border-radius:20px;text-align:center;background:radial-gradient(circle at top left,#4b5c72,#15243a 70%);color:#fff;border:1px solid #c7a45e}
+body.jotun-page .jotun-contact h2{color:#f0d58f;font-size:clamp(24px,3vw,32px);margin:8px auto}
+body.jotun-page .jotun-contact p{max-width:700px;margin:10px auto 18px;color:#e3e9f0}
+body.jotun-page .jotun-contact .back-link{color:#f0d58f}
+body.jotun-page footer{background:#0b1524;border-top:1px solid #b99550}
+@media(max-width:700px){
+ body.jotun-page .jotun-main{width:93%;margin:20px auto 40px}
+ body.jotun-page .jotun-panel{padding:21px 15px;border-radius:16px}
+ body.jotun-page .jotun-feature-grid{grid-template-columns:1fr;gap:12px}
+ body.jotun-page .jotun-steps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.jotun-page .jotun-gallery .work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ body.jotun-page .jotun-gallery .work-gallery img{height:125px}
+ body.jotun-page .jotun-hero{padding:46px 14px}
+ body.jotun-page .jotun-hero:after{inset:8px}
+}
+@media(max-width:380px){body.jotun-page .jotun-gallery .work-gallery{grid-template-columns:1fr}body.jotun-page .jotun-gallery .work-gallery img{height:165px}}
