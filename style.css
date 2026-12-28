@@ -39,3 +39,75 @@ body.interior-exterior-page .page-copy .actions{justify-content:center}
  body.interior-exterior-page .work-gallery img{height:190px;max-height:190px}
  body.interior-exterior-page .page-hero{padding:30px 14px}
 }
+
+/* إصلاح نهائي لتوسيط صفحة الدهانات الداخلية والخارجية وتصغير المعرض */
+body.interior-exterior-page .page-hero,
+body.interior-exterior-page .gallery-section,
+body.interior-exterior-page .page-copy {
+  display:block !important;
+  width: min(94%, 760px) !important;
+  max-width:760px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  text-align:center !important;
+}
+body.interior-exterior-page .page-hero { padding:28px 12px !important; }
+body.interior-exterior-page .crumb,
+body.interior-exterior-page h1,
+body.interior-exterior-page h2,
+body.interior-exterior-page p,
+body.interior-exterior-page figcaption {
+  text-align:center !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+}
+body.interior-exterior-page .page-hero p,
+body.interior-exterior-page .page-copy p { max-width:640px !important; }
+body.interior-exterior-page .work-gallery {
+  display:grid !important;
+  width:100% !important;
+  max-width:700px !important;
+  margin:18px auto !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  justify-items:center !important;
+  gap:12px !important;
+}
+body.interior-exterior-page .work-gallery figure {
+  width:100% !important;
+  max-width:220px !important;
+  min-width:0 !important;
+  margin:0 auto !important;
+}
+body.interior-exterior-page .work-gallery img {
+  display:block !important;
+  width:100% !important;
+  height:135px !important;
+  max-height:135px !important;
+  aspect-ratio:4/3 !important;
+  object-fit:cover !important;
+  margin:0 auto !important;
+}
+body.interior-exterior-page .actions { justify-content:center !important; }
+@media(max-width:600px) {
+  body.interior-exterior-page .page-hero,
+  body.interior-exterior-page .gallery-section,
+  body.interior-exterior-page .page-copy {
+    width:92% !important;
+    max-width:520px !important;
+    padding-left:0 !important;
+    padding-right:0 !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+  }
+  body.interior-exterior-page .work-gallery {
+    width:100% !important;
+    max-width:380px !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:10px !important;
+  }
+  body.interior-exterior-page .work-gallery figure { max-width:175px !important; }
+  body.interior-exterior-page .work-gallery img {
+    height:112px !important;
+    max-height:112px !important;
+  }
+}
